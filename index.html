@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Sukanya 🌸</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+</head>
+
+
+<body>
+
+
+<div id="loader">
+
+<div class="loaderHeart">💗</div>
+
+<p>Creating a little surprise...</p>
+
+</div>
+
+
+<div id="petals"></div>
+
+<div id="sparkles"></div>
+
+
+
+<div id="hiddenMessage">
+
+🐱 You found a tiny surprise!
+
+</div>
+
+
+
+
+<!-- COVER -->
+
+<section class="page active" id="cover">
+
+
+<div class="glass coverBox">
+
+
+<h1>
+For Sukanya
+</h1>
+
+
+<p>
+A tiny birthday world created just for you ✨
+</p>
+
+
+<button class="primary" onclick="nextPage()">
+
+Open Surprise 💕
+
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<!-- WELCOME -->
+
+
+<section class="page">
+
+
+<div class="glass">
+
+
+<h2>
+Happy Birthday Sukanya 🎂
+</h2>
+
+
+<p>
+
+23rd July is a day worth celebrating.
+
+This little website is filled with small surprises, wishes and memories made especially for you.
+
+</p>
+
+
+<button class="primary" onclick="nextPage()">
+
+Continue →
+
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<!-- GIFT -->
+
+
+<section class="page">
+
+
+<h2>
+A Gift Waiting For You 🎁
+</h2>
+
+
+<div id="gift">
+
+
+<div class="giftTop"></div>
+
+<div class="giftBody"></div>
+
+<div class="giftRibbon"></div>
+
+
+</div>
+
+
+<p>
+Tap the gift box ✨
+</p>
+
+
+</section>
+
+
+
+
+
+<!-- AFFIRMATIONS -->
+
+
+<section class="page">
+
+
+<h2>
+Little Reminders 💖
+</h2>
+
+
+
+<div class="cards">
+
+
+<div class="flipCard">
+
+<div class="cardFront">
+🌸
+</div>
+
+<div class="cardBack">
+You deserve happiness every single day.
+</div>
+
+</div>
+
+
+
+<div class="flipCard">
+
+<div class="cardFront">
+🐱
+</div>
+
+<div class="cardBack">
+May your days always have cute surprises.
+</div>
+
+</div>
+
+
+
+<div class="flipCard">
+
+<div class="cardFront">
+🐼
+</div>
+
+<div class="cardBack">
+Stay kind, soft and wonderful.
+</div>
+
+</div>
+
+
+
+<div class="flipCard">
+
+<div class="cardFront">
+✨
+</div>
+
+<div class="cardBack">
+Never forget how special you are.
+</div>
+
+</div>
+
+
+</div>
+
+
+
+<button class="primary" onclick="nextPage()">
+
+Continue →
+
+</button>
+
+
+</section>
+
+
+
+
+
+<!-- LETTER -->
+
+
+<section class="page">
+
+
+<div class="glass letter">
+
+
+<h2>
+A Small Letter 💌
+</h2>
+
+
+<p>
+
+Happy Birthday, Sukanya.
+
+<br><br>
+
+I hope this year brings you countless smiles, peaceful moments and beautiful memories.
+
+I hope you always find people who appreciate your kindness, your smile, and the person you are.
+
+Don't forget to take breaks, enjoy your favourite songs, laugh loudly, and make memories worth remembering.
+
+You deserve days filled with warmth, happiness, good food, cute cats, and maybe even a few BTS songs in the background.
+
+I know we don't really know each other for long, but i do know the pretty soul you have. Making us meet is one of the few right things our "बैलबुद्धि" has done.
+
+ALWAYS REMEMBER THAT YOU ARE WORTHY OF ALL THE HAPPINESS AND YOU DESERVE MUCH MUCH BETTER.
+
+<br><br>
+
+Have the happiest birthday ever ❤️
+
+</p>
+
+
+<button class="primary" onclick="nextPage()">
+
+Continue →
+
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<!-- CATCH STARS -->
+
+
+<section class="page">
+
+
+<h2>
+Catch The Stars ⭐
+</h2>
+
+
+<p>
+Catch 10 stars before the timer ends!
+</p>
+
+
+<div class="gameStats">
+
+⭐ Score:
+<span id="starScore">0</span>
+
+
+&nbsp;&nbsp;
+
+
+⏳ Time:
+<span id="starTimer">20</span>
+
+
+</div>
+
+
+
+<div id="starGame"></div>
+
+
+<button class="primary" onclick="nextPage()">
+
+Continue →
+
+</button>
+
+
+</section>
+<!-- MEMORY MATCH GAME -->
+
+
+<section class="page">
+
+
+<h2>
+Find The Pairs 🃏
+</h2>
+
+
+<p>
+Match all the hidden cards!
+</p>
+
+
+<div id="memoryGame">
+
+
+<div class="memoryCard" data-value="cat">
+<div class="cardInner">
+<div class="cardHidden">?</div>
+<div class="cardImage">🐱</div>
+</div>
+</div>
+
+
+<div class="memoryCard" data-value="cat">
+<div class="cardInner">
+<div class="cardHidden">?</div>
+<div class="cardImage">🐱</div>
+</div>
+</div>
+
+
+
+<div class="memoryCard" data-value="panda">
+<div class="cardInner">
+<div class="cardHidden">?</div>
+<div class="cardImage">🐼</div>
+</div>
+</div>
+
+
+<div class="memoryCard" data-value="panda">
+<div class="cardInner">
+<div class="cardHidden">?</div>
+<div class="cardImage">🐼</div>
+</div>
+</div>
+
+
+
+<div class="memoryCard" data-value="flower">
+<div class="cardInner">
+<div class="cardHidden">?</div>
+<div class="cardImage">🌸</div>
+</div>
+</div>
+
+
+<div class="memoryCard" data-value="flower">
+<div class="cardInner">
+<div class="cardHidden">?</div>
+<div class="cardImage">🌸</div>
+</div>
+</div>
+
+
+
+<div class="memoryCard" data-value="heart">
+<div class="cardInner">
+<div class="cardHidden">?</div>
+<div class="cardImage">💖</div>
+</div>
+</div>
+
+
+<div class="memoryCard" data-value="heart">
+<div class="cardInner">
+<div class="cardHidden">?</div>
+<div class="cardImage">💖</div>
+</div>
+</div>
+
+
+</div>
+
+
+<div id="memoryResult"></div>
+
+
+<button class="primary" onclick="nextPage()">
+
+Continue →
+
+</button>
+
+
+</section>
+
+
+
+
+
+<!-- PICK STAR -->
+
+
+<section class="page">
+
+
+<h2>
+Pick A Star 🌟
+</h2>
+
+
+<p>
+Choose a star and reveal a message.
+</p>
+
+
+<div id="starChoices">
+
+
+<div class="choiceStar">⭐</div>
+
+<div class="choiceStar">⭐</div>
+
+<div class="choiceStar">⭐</div>
+
+<div class="choiceStar">⭐</div>
+
+
+</div>
+
+
+<div id="starMessage"></div>
+
+
+<button class="primary" onclick="nextPage()">
+
+Continue →
+
+</button>
+
+
+</section>
+
+
+
+
+
+<!-- MEMORY JAR -->
+
+
+<section class="page">
+
+
+<h2>
+Memory Jar 🫙
+</h2>
+
+
+<p>
+Tap the jar and discover a tiny birthday note.
+</p>
+
+
+
+<div class="jarScene">
+
+
+<div id="jar">
+
+
+🫙
+
+
+<div class="jarGlow"></div>
+
+
+</div>
+
+
+
+<div id="jarMessage">
+
+</div>
+
+
+</div>
+
+
+
+<button class="primary" onclick="nextPage()">
+
+Continue →
+
+</button>
+
+
+</section>
+
+
+
+
+
+<!-- CONSTELLATION -->
+
+
+<section class="page">
+
+
+<h2>
+A Sky Full Of Stars ✨
+</h2>
+
+
+<p>
+Watch the stars reveal something special...
+</p>
+
+
+<canvas id="constellation"></canvas>
+
+
+<button class="primary" onclick="nextPage()">
+
+Continue →
+
+</button>
+
+
+</section>
+
+
+
+
+
+<!-- CAKE -->
+
+
+<section class="page">
+
+
+<h2>
+Make A Wish 🎂
+</h2>
+
+
+<p>
+Tap every candle to blow them out.
+</p>
+
+
+
+<div id="cake">
+
+
+<div class="candles">
+
+
+<div class="candle">
+
+<div class="flame"></div>
+
+</div>
+
+
+<div class="candle">
+
+<div class="flame"></div>
+
+</div>
+
+
+<div class="candle">
+
+<div class="flame"></div>
+
+</div>
+
+
+</div>
+
+
+
+<div class="cakeTop"></div>
+
+<div class="cakeBody"></div>
+
+
+</div>
+
+
+
+<div id="wish">
+
+</div>
+
+
+</section>
+
+
+
+
+
+<!-- FINAL OUTRO -->
+
+
+<section class="page">
+
+
+<div class="glass final">
+
+
+<h1>
+✨ The End ✨
+</h1>
+
+
+<h2>
+Happy Birthday Sukanya ❤️
+</h2>
+
+
+
+<p>
+
+Thank you for exploring this little birthday world.
+
+<br><br>
+
+May your days be filled with happiness, beautiful memories, good music, cute surprises and endless smiles.
+
+<br><br>
+
+Keep shining 🌸
+
+</p>
+
+
+
+<button id="celebrate" class="primary">
+
+Celebrate 🎉
+
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
